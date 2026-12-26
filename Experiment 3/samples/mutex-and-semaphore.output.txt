@@ -1,0 +1,6 @@
+Mutex and Semaphore Demonstration
+Mutex: Thread entered critical section.
+Mutex: Counter = 1
+Semaphore: Thread entered critical section.
+Semaphore: Counter = 2
+Synchronization completed successfully.

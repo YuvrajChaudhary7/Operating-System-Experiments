@@ -1,0 +1,13 @@
+1
+2
+250
+100
+3
+1
+notes.txt
+hello from sample
+3
+2
+3
+3
+4

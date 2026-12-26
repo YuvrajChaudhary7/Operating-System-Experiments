@@ -1,0 +1,17 @@
+Dining Philosopher Problem
+Philosopher 1 is thinking.
+Philosopher 1 is eating.
+Philosopher 3 is thinking.
+Philosopher 3 is eating.
+Philosopher 5 is thinking.
+Philosopher 2 is thinking.
+Philosopher 4 is thinking.
+Philosopher 3 finished eating.
+Philosopher 1 finished eating.
+Philosopher 5 is eating.
+Philosopher 2 is eating.
+Philosopher 5 finished eating.
+Philosopher 4 is eating.
+Philosopher 2 finished eating.
+Philosopher 4 finished eating.
+All philosophers have completed eating.

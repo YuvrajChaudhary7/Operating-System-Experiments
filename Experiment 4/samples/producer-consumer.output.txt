@@ -1,0 +1,24 @@
+Producer-Consumer Problem using Semaphore
+
+Produced: 1
+Consumed: 1
+Produced: 2
+Consumed: 2
+Produced: 3
+Consumed: 3
+Produced: 4
+Produced: 5
+Consumed: 4
+Produced: 6
+Consumed: 5
+Produced: 7
+Produced: 8
+Consumed: 6
+Produced: 9
+Consumed: 7
+Produced: 10
+Consumed: 8
+Consumed: 9
+Consumed: 10
+
+Producer-Consumer execution completed.

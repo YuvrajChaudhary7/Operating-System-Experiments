@@ -1,0 +1,9 @@
+Enter number of processes: Enter Arrival Time for P1: Enter Burst Time for P1: Enter Arrival Time for P2: Enter Burst Time for P2: Enter Arrival Time for P3: Enter Burst Time for P3: Enter Arrival Time for P4: Enter Burst Time for P4: 
+Process	AT	BT	CT	WT	TAT
+P1	0	5	5	0	5
+P2	1	3	8	4	7
+P3	2	8	16	6	14
+P4	3	6	22	13	19
+
+Average Waiting Time = 5.75
+Average Turnaround Time = 11.25

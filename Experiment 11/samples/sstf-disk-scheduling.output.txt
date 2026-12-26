@@ -1,0 +1,4 @@
+Enter number of requests: Enter request queue: Enter initial head position: 
+Seek sequence: 53 -> 65 -> 67 -> 37 -> 14 -> 98 -> 122 -> 124 -> 183
+
+Total head movement = 236 cylinders

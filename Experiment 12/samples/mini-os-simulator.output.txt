@@ -1,0 +1,70 @@
+
+===== MINI OPERATING SYSTEM =====
+1. Process Management
+2. Memory Management
+3. File Management
+4. Exit
+Enter your choice: 
+--- Process Management ---
+Process ID: 101
+Process Name: System Process
+Process State: Running
+Process Priority: High
+
+===== MINI OPERATING SYSTEM =====
+1. Process Management
+2. Memory Management
+3. File Management
+4. Exit
+Enter your choice: 
+Available Memory: 1000 MB
+Enter memory to allocate (MB): Memory allocated successfully!
+Remaining Memory: 750 MB
+
+Enter memory to release (MB): Memory released successfully!
+Available Memory: 850 MB
+
+===== MINI OPERATING SYSTEM =====
+1. Process Management
+2. Memory Management
+3. File Management
+4. Exit
+Enter your choice: 
+--- File Management ---
+1. Create File
+2. Read File
+3. Delete File
+Enter choice: Enter file name: Enter file data: File created successfully!
+
+===== MINI OPERATING SYSTEM =====
+1. Process Management
+2. Memory Management
+3. File Management
+4. Exit
+Enter your choice: 
+--- File Management ---
+1. Create File
+2. Read File
+3. Delete File
+Enter choice: File Name: notes.txt
+File Data: hello from sample
+
+===== MINI OPERATING SYSTEM =====
+1. Process Management
+2. Memory Management
+3. File Management
+4. Exit
+Enter your choice: 
+--- File Management ---
+1. Create File
+2. Read File
+3. Delete File
+Enter choice: File deleted successfully!
+
+===== MINI OPERATING SYSTEM =====
+1. Process Management
+2. Memory Management
+3. File Management
+4. Exit
+Enter your choice: 
+Exiting Mini OS Simulator...
